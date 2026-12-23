@@ -1,16 +1,30 @@
-## Hi there 👋
+# Bruno Limas
 
-<!--
-**brunolimas/brunolimas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Solutions Architect · Tech Lead · Hands-on Software Engineering**
 
-Here are some ideas to get you started:
+I have 10+ years of experience in software engineering and have led technical decisions and development teams since 2020. My focus is designing and evolving reliable distributed systems, with hands-on experience in **Java, C#/.NET and AWS**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Engineering focus
+
+| Area | Technologies & practices |
+| --- | --- |
+| Solution architecture | DDD, Clean Architecture, microservices, event-driven architecture |
+| Backend & integrations | Java, Spring Boot, C#/.NET, REST/SOAP, API contracts |
+| Cloud & delivery | AWS, Azure, Docker, Kubernetes, CI/CD |
+| Reliability & security | Idempotency, observability, OAuth 2.0, OIDC, mTLS |
+| Technical leadership | Architecture decisions, code reviews, mentoring and pragmatic AI-assisted development |
+
+## What I care about
+
+- Modernizing critical systems without unnecessary disruption.
+- Designing integrations that are resilient, secure and maintainable.
+- Helping teams connect architectural decisions to business outcomes.
+- Documenting the trade-offs behind a solution, not just the implementation.
+
+My professional work includes financial platforms, credit engines, payments and enterprise integrations. My portfolio focuses on independent demonstrations and engineering concepts without exposing proprietary company code.
+
+---
+
+**PT-BR:** Arquiteto de Soluções e Tech Lead com mais de 10 anos de experiência em engenharia de software. Atuo da concepção da arquitetura à entrega, com foco em sistemas distribuídos, integrações e modernização de aplicações.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/brunolimas1/)
