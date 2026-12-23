@@ -37,3 +37,9 @@ My professional work includes financial platforms, credit engines, payments and 
 - [Credit Engine](https://github.com/brunolimas/credit-engine) — .NET, explainable policy evaluation, versioning and deterministic replay.
 
 Independent demonstrations with synthetic data and passing CI.
+
+## Currently building | Projeto em desenvolvimento
+
+**EN:** Designing and developing an independent financial technology platform, focused on scalable architecture, secure integrations and reliable distributed systems. The project is currently private.
+
+**PT-BR:** Atualmente desenvolvo e projeto uma plataforma tecnológica independente para o mercado financeiro, com foco em arquitetura escalável, integrações seguras e sistemas distribuídos resilientes. O projeto permanece privado.
