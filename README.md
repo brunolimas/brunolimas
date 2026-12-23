@@ -31,7 +31,7 @@ My professional work includes financial platforms, credit engines, payments and 
 
 ## Portfolio & architecture labs
 
-[View my bilingual architecture portfolio](https://bruno-limas-portfolio.verdantmule32.chatgpt.site) — technical case studies and professional experience (PT/EN).
+[View my bilingual architecture portfolio](https://brunolimas.github.io/) — technical case studies and professional experience (PT/EN).
 
 - [Distributed Payments](https://github.com/brunolimas/distributed-payments) — Java, Kafka, PostgreSQL, transactional outbox and failure recovery.
 - [Credit Engine](https://github.com/brunolimas/credit-engine) — .NET, explainable policy evaluation, versioning and deterministic replay.
