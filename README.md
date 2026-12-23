@@ -28,3 +28,12 @@ My professional work includes financial platforms, credit engines, payments and 
 **PT-BR:** Arquiteto de Soluções e Tech Lead com mais de 10 anos de experiência em engenharia de software. Atuo da concepção da arquitetura à entrega, com foco em sistemas distribuídos, integrações e modernização de aplicações.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/brunolimas1/)
+
+## Portfolio & architecture labs
+
+[View my bilingual architecture portfolio](https://bruno-limas-portfolio.verdantmule32.chatgpt.site) — technical case studies and professional experience (PT/EN).
+
+- [Distributed Payments](https://github.com/brunolimas/distributed-payments) — Java, Kafka, PostgreSQL, transactional outbox and failure recovery.
+- [Credit Engine](https://github.com/brunolimas/credit-engine) — .NET, explainable policy evaluation, versioning and deterministic replay.
+
+Independent demonstrations with synthetic data and passing CI.
